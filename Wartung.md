@@ -1,0 +1,1 @@
+Mit /Wartungn an kannst du dein Minecraft 1.8.8 server in Wartung Setzen
